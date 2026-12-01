@@ -1,0 +1,82 @@
+# ============================================================
+# Isabelle/HOL
+# ============================================================
+
+# Isabelle user settings and cache
+.isabelle/
+.isabelle-cache/
+
+# Generated session artifacts
+heaps/
+browser_info/
+
+# Local build directories
+/build/
+/output/
+/dist/
+
+# ============================================================
+# Temporary and backup files
+# ============================================================
+
+*~
+*.bak
+*.tmp
+*.swp
+*.swo
+#*#
+.#*
+
+# ============================================================
+# LaTeX generated files
+# ============================================================
+
+*.aux
+*.log
+*.toc
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# ============================================================
+# Editors and IDEs
+# ============================================================
+
+.vscode/
+.idea/
+.jedit/
+.history/
+
+# ============================================================
+# Python (auxiliary research scripts)
+# ============================================================
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+
+# ============================================================
+# Operating systems
+# ============================================================
+
+.DS_Store
+Thumbs.db
+.directory
+
+# ============================================================
+# Preserve Isabelle source files
+# ============================================================
+
+!*.thy
+!*.ML
+!ROOT
+!ROOTS
+!document/
+!document/*.tex
+!document/*.bib
